@@ -1,4 +1,4 @@
-# Estimator Bench
+# Estimation Evaluation Instrument
 
 **Evaluate supplied estimator results against declared references and inspect exchange and replay bindings.**
 
